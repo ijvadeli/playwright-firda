@@ -1,0 +1,23 @@
+{
+  "name": "playwright-firda",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ijvadeli/playwright-firda.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ijvadeli/playwright-firda/issues"
+  },
+  "homepage": "https://github.com/ijvadeli/playwright-firda#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11"
+  }
+}
